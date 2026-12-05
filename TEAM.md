@@ -14,11 +14,11 @@ Web Application
 
 | Roll No | Name | Role |
 |---|---|---|
-| 01 | Student 1 | Team Leader |
-| 02 | Student 2 | Frontend Developer |
-| 03 | Student 3 | Backend Developer |
-| 04 | Student 4 | Tester |
-| 05 | Student 5 | Documentation |
+| 01 | Trupti| Team Leader |
+| 02 | Manali | Frontend Developer |
+| 03 | Yogita | Backend Developer |
+| 04 |Vaishnavi  | Tester |
+| 05 | Prachi | Documentation |
 
 ## Team Objective
 To work together and develop a Student Management System using Agile methodology.
